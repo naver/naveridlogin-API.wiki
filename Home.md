@@ -12,7 +12,7 @@
 | 공식 개발 가이드 | https://developers.naver.com/docs/login/api/api.md |
 | 검수 가이드 | https://developers.naver.com/docs/login/verify/verify.md |
 | 애플리케이션 등록 | https://developers.naver.com/apps/#/register |
-| SDK 가이드 | [[SDK 가이드]] |
+| 네이버 로그인 SDK | https://developers.naver.com/docs/login/sdks/sdks.md |
 
 ---
 
